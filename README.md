@@ -1,7 +1,5 @@
 # Dataset
 
-Place `heart.csv` in this folder (it is git-ignored on purpose).
-
 **Source:** *Heart Failure Prediction Dataset* on Kaggle (fedesoriano), which combines five public
 heart disease datasets (Cleveland, Hungarian, Switzerland, Long Beach VA, Stalog). 918 rows, 11 features,
 target column `HeartDisease`.
