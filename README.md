@@ -19,3 +19,6 @@ https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
 | Oldpeak | ST depression induced by exercise |
 | ST_Slope | Up, Flat, Down |
 | HeartDisease | Target: 1 = heart disease, 0 = normal |
+
+
+<img width="1262" height="650" alt="Screenshot 2026-11-29 123320" src="https://github.com/user-attachments/assets/33d2376e-55d2-4d54-9e31-4cae2c1f04a7" />
